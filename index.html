@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Beam_99s</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,0,128,0.18),
+            rgba(0,150,255,0.15),
+            rgba(0,255,150,0.15),
+            rgba(255,200,0,0.12)
+        ),
+        linear-gradient(
+            rgba(0,0,0,0.60),
+            rgba(0,0,0,0.60)
+        ),
+        #1e1e1e;
+
+    background-size: 400% 400%;
+    animation: rainbowBackground 15s ease infinite;
+}
+
+@keyframes rainbowBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: auto;
+    padding: 55px 25px 80px;
+    text-align: center;
+}
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.profile-box {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 25px;
+
+    border: 5px solid white;
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.12);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 0 0 3px rgba(255,255,255,0.15),
+        0 10px 30px rgba(0,0,0,0.5);
+}
+
+.profile-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-placeholder {
+    font-size: 45px;
+    opacity: 0.7;
+}
+
+
+/* =========================
+   USERNAME
+========================= */
+
+.username {
+    display: inline-block;
+
+    font-size: 42px;
+    font-weight: bold;
+
+    padding: 12px 25px;
+    margin-bottom: 15px;
+
+    border: 3px solid rgba(255,255,255,0.9);
+    border-radius: 18px;
+
+    background: rgba(0,0,0,0.35);
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.4);
+}
+
+
+/* =========================
+   CONTACT TITLE
+========================= */
+
+.content-count {
+    display: inline-block;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    padding: 10px 22px;
+    margin-bottom: 35px;
+
+    border: 3px solid white;
+    border-radius: 15px;
+
+    background: rgba(0,0,0,0.35);
+}
+
+
+/* =========================
+   SOCIAL LINKS
+========================= */
+
+.link {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+    min-height: 82px;
+
+    padding: 12px 20px;
+    margin: 18px 0;
+
+    border: 4px solid rgba(255,255,255,0.9);
+    border-radius: 25px;
+
+    color: #111;
+    text-decoration: none;
+
+    font-size: 22px;
+    font-weight: bold;
+
+    transition: 0.25s;
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.35);
+}
+
+
+/* hover */
+
+.link:hover {
+    transform: scale(1.025);
+}
+
+
+/* =========================
+   SMALL ICON
+========================= */
+
+.icon-box {
+    width: 52px;
+    height: 52px;
+
+    min-width: 52px;
+
+    margin-right: 18px;
+
+    border: 3px solid white;
+    border-radius: 13px;
+
+    background: rgba(255,255,255,0.4);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.icon-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.icon-placeholder {
+    font-size: 24px;
+}
+
+
+/* =========================
+   PLATFORM COLORS
+========================= */
+
+/* Instagram */
+
+.instagram {
+    background:
+        linear-gradient(
+            135deg,
+            #833ab4,
+            #fd1d1d,
+            #fcb045
+        );
+    color: white;
+}
+
+
+/* Facebook */
+
+.facebook {
+    background:
+        linear-gradient(
+            135deg,
+            #1877f2,
+            #4facfe
+        );
+    color: white;
+}
+
+
+/* TikTok */
+
+.tiktok {
+    background:
+        linear-gradient(
+            135deg,
+            #000000,
+            #434242
+        );
+    color: white;
+}
+
+
+/* LINE */
+
+.line {
+    background:
+        linear-gradient(
+            135deg,
+            #799015,
+            #b7ffbf
+        );
+    color: #111;
+}
+
+
+/* YouTube */
+
+.youtube {
+    background:
+        linear-gradient(
+            135deg,
+            #ff0000,
+            #ff5555
+        );
+    color: white;
+}
+
+
+/* =========================
+   SETTINGS BUTTON
+========================= */
+
+.settings-button {
+
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    width: 55px;
+    height: 55px;
+
+    border: 3px solid white;
+    border-radius: 50%;
+
+    background: rgba(0,0,0,0.75);
+
+    color: white;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+    z-index: 1000;
+}
+
+
+/* =========================
+   SETTINGS PANEL
+========================= */
+
+.settings-panel {
+
+    position: fixed;
+
+    top: 0;
+    right: -360px;
+
+    width: 350px;
+    max-width: 90%;
+
+    height: 100vh;
+
+    background: #151515;
+
+    border-left: 3px solid white;
+
+    padding: 25px;
+
+    overflow-y: auto;
+
+    z-index: 999;
+
+    transition: 0.3s;
+
+    box-shadow:
+        -10px 0 30px rgba(0,0,0,0.5);
+}
+
+
+.settings-panel.open {
+    right: 0;
+}
+
+
+.settings-panel h2 {
+    margin-top: 0;
+}
+
+
+.setting {
+    margin: 20px 0;
+
+    padding: 15px;
+
+    border: 2px solid #555;
+    border-radius: 15px;
+}
+
+
+.setting label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-weight: bold;
+}
+
+
+.setting input[type="file"] {
+    width: 100%;
+}
+
+
+.setting input[type="range"] {
+    width: 100%;
+}
+
+
+/* =========================
+   COLOR BUTTONS
+========================= */
+
+.color-buttons {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 10px;
+}
+
+
+.color-button {
+
+    border: 3px solid white;
+
+    border-radius: 12px;
+
+    padding: 12px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+.instagram-color {
+    background: linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);
+}
+
+.facebook-color {
+    background: #1877f2;
+}
+
+.tiktok-color {
+    background: #000;
+}
+
+.line-color {
+    background: #00c300;
+    color: white;
+}
+
+.youtube-color {
+    background: #ff0000;
+}
+
+
+/* =========================
+   CLOSE BUTTON
+========================= */
+
+.close-settings {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 12px;
+
+    border: 2px solid white;
+
+    border-radius: 12px;
+
+    background: transparent;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 40px 15px 70px;
+    }
+
+    .profile-box {
+        width: 125px;
+        height: 125px;
+    }
+
+    .username {
+        font-size: 28px;
+        padding: 10px 16px;
+    }
+
+    .content-count {
+        font-size: 18px;
+    }
+
+    .link {
+        min-height: 72px;
+        font-size: 19px;
+        border-width: 3px;
+    }
+
+    .icon-box {
+        width: 45px;
+        height: 45px;
+        min-width: 45px;
+        margin-right: 14px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- รูปโปรไฟล์ -->
+
+    <div class="profile-box">
+
+        <img
+        src="https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/7069d110a99dc34355467d3ed625e4f8~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=8f72dd29&x-expires=1786521600&x-signature=G%2FebRdYuHIjQKxQzRGoOkVXJb0U%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2"
+        >
+
+        <div
+            id="profilePlaceholder"
+            class="profile-placeholder"https://
+        >
+        
+        </div>
+
+    </div>
+
+
+    <!-- ชื่อ -->
+
+    <div class="username">
+        TEERADON KHUEANKAEW
+    </div>
+
+
+    <!-- หัวข้อ -->
+
+    <div class="content-count">
+        ช่องทางการติดต่อ
+    </div>
+
+
+    <!-- INSTAGRAM -->
+
+    <a
+        class="link instagram"
+        href="https://www.instagram.com/teeradonkhueankaew/"
+        target="_blank"
+    >
+
+        <div class="icon-box">
+
+            <img
+        src="https://www.matichon.co.th/wp-content/uploads/2018/10/instagram-1581266_960_720.jpg"
+    >
+            <div
+                id="instagramPlaceholder"
+                class="icon-placeholder"
+            >
+                
+            </div>
+
+        </div>
+
+        Instagram
+
+    </a>
+
+
+    <!-- FACEBOOK -->
+
+    <a
+        class="link facebook"
+        href="https://www.facebook.com/teeradonkhueankaew"
+        target="_blank"
+    >
+
+        <div class="icon-box">
+
+            <img
+        src="https://cdn-1.webcatalog.io/catalog/facebook/facebook-social-preview.png?v=1785112873002"
+            >
+            <div
+                id="facebookPlaceholder"
+                class="icon-placeholder"
+            >
+                
+            </div>
+
+        </div>
+
+        Facebook
+
+    </a>
+
+
+    <!-- TIKTOK -->
+
+    <a
+        class="link tiktok"
+        href="https://www.tiktok.com/@teeradon_o_o_"
+        target="_blank"
+    >
+
+        <div class="icon-box">
+
+            <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsNlKzHQgWWdnKPPklzH_HteFftqydWcP-wwHeuILX6OiWFjbreRVH2Wmj&s=10"
+            >
+            <div
+                id="tiktokPlaceholder"
+                class="icon-placeholder"
+            >
+                
+            </div>
+
+        </div>
+
+        TikTok
+
+    </a>
+
+
+    <!-- LINE -->
+
+    <a
+        class="link line"
+        href="#"
+        target="_blank"
+    >
+
+        <div class="icon-box">
+
+            <img
+        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNpJyt06Q7WqSEu950DEStEeqff2TC6MZv4jYMv1n66cH0YIzykdiCZ1o&s=10
+        "
+            >
+            <div
+                id="linePlaceholder"
+                class="icon-placeholder"
+            >
+                
+            </div>
+
+        </div>
+
+        LINE
+
+    </a>
+
+
+</div>
+
+
+<!-- =========================
+     SETTINGS BUTTON
+========================= -->
+
+<button
+    class="settings-button"
+    onclick="openSettings()"
+>
+    ⚙️
+</button>
+
+
+<!-- =========================
+     SETTINGS PANEL
+========================= -->
+
+<div
+    id="settingsPanel"
+    class="settings-panel"
+>
+
+
+    <h2>⚙️ ตั้งค่าเว็บไซต์</h2>
+
+
+    <!-- BACKGROUND -->
+
+    <div class="setting">
+
+        <label>
+            🖼️ รูปพื้นหลัง
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeBackground(event)"
+        >
+
+    </div>
+
+
+    <!-- PROFILE -->
+
+    <div class="setting">
+
+        <label>
+            👤 รูปโปรไฟล์
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeProfile(event)"
+        >
+
+    </div>
+
+
+    <!-- INSTAGRAM -->
+
+    <div class="setting">
+
+        <label>
+            📷 รูป Instagram
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeIcon(event,'instagram')"
+        >
+
+    </div>
+
+
+    <!-- FACEBOOK -->
+
+    <div class="setting">
+
+        <label>
+            Facebook
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeIcon(event,'facebook')"
+        >
+
+    </div>
+
+
+    <!-- TIKTOK -->
+
+    <div class="setting">
+
+        <label>
+            🎵 รูป TikTok
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeIcon(event,'tiktok')"
+        >
+
+    </div>
+
+
+    <!-- LINE -->
+
+    <div class="setting">
+
+        <label>
+            🟢 รูป LINE
+        </label>
+
+        <input
+            type="file"
+            accept="image/*"
+            onchange="changeIcon(event,'line')"
+        >
+
+    </div>
+
+
+    <!-- BRIGHTNESS -->
+
+    <div class="setting">
+
+        <label>
+            🌙 ความมืดของพื้นหลัง
+        </label>
+
+        <input
+            type="range"
+            min="0"
+            max="90"
+            value="60"
+            oninput="changeBrightness(this.value)"
+        >
+
+    </div>
+
+
+    <!-- COLORS -->
+
+    <div class="setting">
+
+        <label>
+            🎨 สีช่องทาง
+        </label>
+
+
+        <div class="color-buttons">
+
+
+            <button
+                class="color-button instagram-color"
+                onclick="setColor('instagram')"
+            >
+                Instagram
+            </button>
+
+
+            <button
+                class="color-button facebook-color"
+                onclick="setColor('facebook')"
+            >
+                Facebook
+            </button>
+
+
+            <button
+                class="color-button tiktok-color"
+                onclick="setColor('tiktok')"
+            >
+                TikTok
+            </button>
+
+
+            <button
+                class="color-button line-color"
+                onclick="setColor('line')"
+            >
+                LINE
+            </button>
+
+
+            <button
+                class="color-button youtube-color"
+                onclick="setColor('youtube')"
+            >
+                YouTube
+            </button>
+
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="close-settings"
+        onclick="closeSettings()"
+    >
+        ปิดการตั้งค่า
+    </button>
+
+
+</div>
+
+
+<script>
+
+
+/* =========================
+   SETTINGS
+========================= */
+
+function openSettings() {
+
+    document
+        .getElementById("settingsPanel")
+        .classList.add("open");
+
+}
+
+
+function closeSettings() {
+
+    document
+        .getElementById("settingsPanel")
+        .classList.remove("open");
+
+}
+
+
+/* =========================
+   BACKGROUND
+========================= */
+
+function changeBackground() {
+
+    const backgroundURL =
+        "https://scontent.fcnx4-1.fna.fbcdn.net/v/t39.30808-6/675245593_1316779620332065_874133757551181902_n.jpg?stp=dst-jpg_tt6&cstp=mx1440x1440&ctp=s590x590&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_eui2=AeFqlPWuNR02BLryITx_XduyXO1SaNM8-Bpc7VJo0zz4GqcBBQg03RIR-4SdrO5ooHObc_G6VO8ozO6oXzz8rG4n&_nc_ohc=G8wUxRe0s64Q7kNvwGpwbzM&_nc_oc=AdrVPLFAn03YyWqvcEQXP2uhSz-ht0tg9Q4Mfqg2ymOogsKpENt9AynODBdte55cSHdUnNIi7Ldesl__BQ8Y3lUZ&_nc_zt=23&_nc_ht=scontent.fcnx4-1.fna&_nc_gid=BD_L66I5DvR66nZiysz5wg&_nc_ss=7b2a8&oh=00_AQGDIfH88KKMJQ3Rfc81wL94ZHaCngdrCBqy10Mbd7diow&oe=6A7F8118";
+
+    document.body.style.backgroundImage =
+        `
+        linear-gradient(
+            135deg,
+            rgba(255,0,128,0.20),
+            rgba(0,150,255,0.18),
+            rgba(0,255,150,0.18),
+            rgba(255,200,0,0.15)
+        ),
+        linear-gradient(
+            rgba(0,0,0,0.60),
+            rgba(0,0,0,0.60)
+        ),
+        url("${backgroundURL}")
+        `;
+
+    document.body.style.backgroundSize =
+        "400% 400%, 100% 100%, cover";
+
+    document.body.style.backgroundPosition =
+        "center, center, center";
+
+    document.body.style.backgroundRepeat =
+        "no-repeat";
+
+    document.body.style.backgroundAttachment =
+        "fixed";
+}
+
+/* เปลี่ยนพื้นหลังทันทีเมื่อเปิดเว็บ */
+changeBackground();
+
+/* =========================
+   PROFILE
+========================= */
+
+function changeProfile(event) {
+
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function(e) {
+
+        const img =
+            document.getElementById("profileImage");
+
+        img.src = e.target.result;
+
+        img.style.display = "block";
+
+        document
+            .getElementById("profilePlaceholder")
+            .style.display = "none";
+
+    };
+
+    reader.readAsDataURL(file);
+}
+
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+function changeIcon(event, platform) {
+
+    const file = event.target.files[0];
+
+    if (!file) return;
+
+    const reader = new FileReader();
+
+    reader.onload = function(e) {
+
+        const img =
+            document.getElementById(platform + "Image");
+
+        const placeholder =
+            document.getElementById(platform + "Placeholder");
+
+        img.src = e.target.result;
+
+        img.style.display = "block";
+
+        placeholder.style.display = "none";
+
+    };
+
+    reader.readAsDataURL(file);
+}
+
+
+/* =========================
+   BRIGHTNESS
+========================= */
+
+function changeBrightness(value) {
+
+    const darkness = value / 100;
+
+    document.body.style.setProperty(
+        "--darkness",
+        darkness
+    );
+
+}
+
+
+/* =========================
+   COLORS
+========================= */
+
+function setColor(platform) {
+
+    const links =
+        document.querySelectorAll(".link");
+
+    links.forEach(link => {
+
+        link.classList.remove(
+            "instagram",
+            "facebook",
+            "tiktok",
+            "line",
+            "youtube"
+        );
+
+    });
+
+
+    const selected =
+        document.querySelectorAll(
+            "." + platform
+        );
+
+    selected.forEach(link => {
+
+        link.classList.add(platform);
+
+    });
+
+}
+
+</script>
+
+
+</body>
+</html>
